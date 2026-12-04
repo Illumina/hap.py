@@ -376,7 +376,7 @@ int main(int argc, char *argv[])
                 refend >= current_interval.start)
             {
                 current_interval.start = std::min(refstart, current_interval.start);
-                current_interval.end = std::max(refstart, current_interval.end);
+                current_interval.end = std::max(refend, current_interval.end);
                 if(current_interval.extra.find(extra) == std::string::npos)
                 {
                     current_interval.extra += ";" + extra;
